@@ -30,7 +30,7 @@ Una dificultad a la hora de ejecutar el shellcode radica en saber exactamente en
 
 Cada NOP ocupa un byte (0x90 en Assembler) y es una instrucción que no hace nada, sólo avanza el contador del programa a la siguiente instrucción a ejecutar.
 
-Si se agregan varias instrucciones NOP (formando un NOP sled o tobogán de NOPs que -sin hacer nadalleven hacia la ejecución del shellcode) y se modifica el flujo de ejecución para que salte allí, sabemos que eventualmente el shellcode se va a ejecutar.
+Si se agregan varias instrucciones NOP (formando un NOP sled o tobogán de NOPs que -sin hacer nada lleven hacia la ejecución del shellcode) y se modifica el flujo de ejecución para que salte allí, sabemos que eventualmente el shellcode se va a ejecutar.
 
 Esto permite tener margen de error al definir la dirección de retorno y aumenta las chances de ejecutar el shellcode.
 
